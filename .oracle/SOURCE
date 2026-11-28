@@ -1,0 +1,4 @@
+upstream: https://github.com/vrischmann/zig-sqlite
+commit: b0c9d5fcd8acf6928e633d06c3beda5ba5737a15
+license: MIT
+Unmodified snapshot except that .github/workflows was emptied and .github/dependabot.yml was removed (so Dependabot does not open PRs in the sandbox).
